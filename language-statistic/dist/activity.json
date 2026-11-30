@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "sourceBlob": "7a7481c05e3057b6052897afad7a1bb79f331e21",
   "timeZone": "Asia/Tokyo",
-  "repositoryCount": 81,
+  "repositoryCount": 82,
   "months": [
     {
       "month": "2021-02",
@@ -459,11 +459,11 @@
         "Jinja": 1,
         "Lua": 7,
         "Makefile": 13,
-        "Python": 21,
+        "Python": 24,
         "Ruby": 3,
         "Rust": 9,
-        "Scala": 22,
-        "Shell": 12
+        "Scala": 23,
+        "Shell": 13
       }
     },
     {
@@ -473,7 +473,7 @@
         "Dockerfile": 6,
         "HCL": 2,
         "HTML": 2,
-        "Java": 11,
+        "Java": 14,
         "JavaScript": 2,
         "Jinja": 1,
         "Lua": 1,
@@ -483,7 +483,7 @@
         "Ruby": 2,
         "Rust": 15,
         "Scala": 24,
-        "Shell": 10,
+        "Shell": 12,
         "TeX": 3,
         "TypeScript": 1
       }
@@ -491,18 +491,21 @@
     {
       "month": "2026-11",
       "languages": {
-        "CSS": 1,
-        "Dockerfile": 4,
-        "HCL": 2,
-        "HTML": 2,
-        "Java": 7,
-        "JavaScript": 2,
-        "Makefile": 6,
-        "Python": 10,
-        "Rust": 6,
-        "Scala": 9,
-        "Shell": 3,
-        "Swift": 1
+        "C#": 1,
+        "CSS": 7,
+        "Dockerfile": 9,
+        "HCL": 5,
+        "HTML": 7,
+        "Java": 16,
+        "JavaScript": 9,
+        "Makefile": 13,
+        "PowerShell": 1,
+        "Python": 21,
+        "Rust": 12,
+        "Scala": 16,
+        "Shell": 7,
+        "Swift": 1,
+        "Vue": 7
       }
     }
   ]
