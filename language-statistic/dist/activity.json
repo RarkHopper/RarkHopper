@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "sourceBlob": "7a7481c05e3057b6052897afad7a1bb79f331e21",
   "timeZone": "Asia/Tokyo",
-  "repositoryCount": 82,
+  "repositoryCount": 84,
   "months": [
     {
       "month": "2021-02",
@@ -506,6 +506,18 @@
         "Shell": 7,
         "Swift": 1,
         "Vue": 7
+      }
+    },
+    {
+      "month": "2026-12",
+      "languages": {
+        "CSS": 1,
+        "JavaScript": 1,
+        "Makefile": 1,
+        "Python": 1,
+        "Scala": 1,
+        "Shell": 1,
+        "TypeScript": 1
       }
     }
   ]

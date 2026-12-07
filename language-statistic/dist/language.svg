@@ -10,78 +10,78 @@
     .detail { font-weight: 400; }
     @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
   </style>
-    <g><rect class="cell" x="0" y="0" width="346.127" height="266.974" /><title>Python — 30.0% — 19 repositories</title>
-    <text class="label" x="173.063" text-anchor="middle"><tspan x="173.063" y="131.947" font-size="11" font-weight="600"><tspan fill="#3572A5">●</tspan> Python</tspan><tspan class="detail" x="173.063" y="142.621" font-size="7.92">30.0% (19 repos)</tspan></text>
+    <g><rect class="cell" x="0" y="0" width="346.729" height="267.325" /><title>Python — 30.1% — 20 repositories</title>
+    <text class="label" x="173.365" text-anchor="middle"><tspan x="173.365" y="132.123" font-size="11" font-weight="600"><tspan fill="#3572A5">●</tspan> Python</tspan><tspan class="detail" x="173.365" y="142.797" font-size="7.92">30.1% (20 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="0" y="266.974" width="346.127" height="173.026" /><title>TypeScript — 19.4% — 18 repositories</title>
-    <text class="label" x="173.063" text-anchor="middle"><tspan x="173.063" y="351.947" font-size="11" font-weight="600"><tspan fill="#3178c6">●</tspan> TypeScript</tspan><tspan class="detail" x="173.063" y="362.621" font-size="7.92">19.4% (18 repos)</tspan></text>
+    <g><rect class="cell" x="0" y="267.325" width="346.729" height="172.675" /><title>TypeScript — 19.4% — 19 repositories</title>
+    <text class="label" x="173.365" text-anchor="middle"><tspan x="173.365" y="352.123" font-size="11" font-weight="600"><tspan fill="#3178c6">●</tspan> TypeScript</tspan><tspan class="detail" x="173.365" y="362.797" font-size="7.92">19.4% (19 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="346.127" y="0" width="227.661" height="212.527" /><title>Scala — 15.7% — 1 repository</title>
-    <text class="label" x="459.957" text-anchor="middle"><tspan x="459.957" y="104.724" font-size="11" font-weight="600"><tspan fill="#c22d40">●</tspan> Scala</tspan><tspan class="detail" x="459.957" y="115.398" font-size="7.92">15.7% (1 repo)</tspan></text>
+    <g><rect class="cell" x="346.729" y="0" width="228.028" height="213.199" /><title>Scala — 15.8% — 1 repository</title>
+    <text class="label" x="460.743" text-anchor="middle"><tspan x="460.743" y="105.06" font-size="11" font-weight="600"><tspan fill="#c22d40">●</tspan> Scala</tspan><tspan class="detail" x="460.743" y="115.734" font-size="7.92">15.8% (1 repo)</tspan></text>
     </g>
-    <g><rect class="cell" x="573.787" y="0" width="126.213" height="212.527" /><title>Rust — 8.7% — 9 repositories</title>
-    <text class="label" x="636.894" text-anchor="middle"><tspan x="636.894" y="104.724" font-size="11" font-weight="600"><tspan fill="#dea584">●</tspan> Rust</tspan><tspan class="detail" x="636.894" y="115.398" font-size="7.92">8.7% (9 repos)</tspan></text>
+    <g><rect class="cell" x="574.757" y="0" width="125.243" height="213.199" /><title>Rust — 8.7% — 9 repositories</title>
+    <text class="label" x="637.378" text-anchor="middle"><tspan x="637.378" y="105.06" font-size="11" font-weight="600"><tspan fill="#dea584">●</tspan> Rust</tspan><tspan class="detail" x="637.378" y="115.734" font-size="7.92">8.7% (9 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="346.127" y="212.527" width="113.904" height="148.761" /><title>HTML — 5.5% — 21 repositories</title>
-    <text class="label" x="403.079" text-anchor="middle"><tspan x="403.079" y="285.368" font-size="11" font-weight="600"><tspan fill="#e34c26">●</tspan> HTML</tspan><tspan class="detail" x="403.079" y="296.043" font-size="7.92">5.5% (21 repos)</tspan></text>
+    <g><rect class="cell" x="346.729" y="213.199" width="113.723" height="148.322" /><title>HTML — 5.5% — 21 repositories</title>
+    <text class="label" x="403.591" text-anchor="middle"><tspan x="403.591" y="285.82" font-size="11" font-weight="600"><tspan fill="#e34c26">●</tspan> HTML</tspan><tspan class="detail" x="403.591" y="296.494" font-size="7.92">5.5% (21 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="346.127" y="361.289" width="113.904" height="78.711" /><title>Java — 2.9% — 4 repositories</title>
-    <text class="label" x="403.079" text-anchor="middle"><tspan x="403.079" y="399.104" font-size="11" font-weight="600"><tspan fill="#b07219">●</tspan> Java</tspan><tspan class="detail" x="403.079" y="409.779" font-size="7.92">2.9% (4 repos)</tspan></text>
+    <g><rect class="cell" x="346.729" y="361.521" width="113.723" height="78.479" /><title>Java — 2.9% — 4 repositories</title>
+    <text class="label" x="403.591" text-anchor="middle"><tspan x="403.591" y="399.22" font-size="11" font-weight="600"><tspan fill="#b07219">●</tspan> Java</tspan><tspan class="detail" x="403.591" y="409.895" font-size="7.92">2.9% (4 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="460.031" y="212.527" width="96.614" height="80.696" /><title>JavaScript — 2.5% — 22 repositories</title>
-    <text class="label" x="508.338" text-anchor="middle"><tspan x="508.338" y="251.336" font-size="11" font-weight="600"><tspan fill="#f1e05a">●</tspan> JavaScript</tspan><tspan class="detail" x="508.338" y="262.01" font-size="7.92">2.5% (22 repos)</tspan></text>
+    <g><rect class="cell" x="460.452" y="213.199" width="96.525" height="80.56" /><title>JavaScript — 2.5% — 23 repositories</title>
+    <text class="label" x="508.715" text-anchor="middle"><tspan x="508.715" y="251.939" font-size="11" font-weight="600"><tspan fill="#f1e05a">●</tspan> JavaScript</tspan><tspan class="detail" x="508.715" y="262.614" font-size="7.92">2.5% (23 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="460.031" y="293.224" width="96.614" height="79.064" /><title>Vue — 2.5% — 8 repositories</title>
-    <text class="label" x="508.338" text-anchor="middle"><tspan x="508.338" y="331.216" font-size="11" font-weight="600"><tspan fill="#41b883">●</tspan> Vue</tspan><tspan class="detail" x="508.338" y="341.89" font-size="7.92">2.5% (8 repos)</tspan></text>
+    <g><rect class="cell" x="460.452" y="293.759" width="96.525" height="78.776" /><title>Vue — 2.5% — 8 repositories</title>
+    <text class="label" x="508.715" text-anchor="middle"><tspan x="508.715" y="331.607" font-size="11" font-weight="600"><tspan fill="#41b883">●</tspan> Vue</tspan><tspan class="detail" x="508.715" y="342.282" font-size="7.92">2.5% (8 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="460.031" y="372.288" width="96.614" height="67.712" /><title>Jinja — 2.1% — 5 repositories</title>
-    <text class="label" x="508.338" text-anchor="middle"><tspan x="508.338" y="404.604" font-size="11" font-weight="600"><tspan fill="#a52a22">●</tspan> Jinja</tspan><tspan class="detail" x="508.338" y="415.278" font-size="7.92">2.1% (5 repos)</tspan></text>
+    <g><rect class="cell" x="460.452" y="372.535" width="96.525" height="67.465" /><title>Jinja — 2.1% — 5 repositories</title>
+    <text class="label" x="508.715" text-anchor="middle"><tspan x="508.715" y="404.728" font-size="11" font-weight="600"><tspan fill="#a52a22">●</tspan> Jinja</tspan><tspan class="detail" x="508.715" y="415.402" font-size="7.92">2.1% (5 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="556.645" y="212.527" width="72.575" height="89.249" /><title>Go — 2.1% — 9 repositories</title>
-    <text class="label" x="592.932" text-anchor="middle"><tspan x="592.932" y="255.612" font-size="11" font-weight="600"><tspan fill="#00ADD8">●</tspan> Go</tspan><tspan class="detail" x="592.932" y="266.286" font-size="7.92">2.1% (9 repos)</tspan></text>
+    <g><rect class="cell" x="556.978" y="213.199" width="72.405" height="89.05" /><title>Go — 2.1% — 9 repositories</title>
+    <text class="label" x="593.18" text-anchor="middle"><tspan x="593.18" y="256.184" font-size="11" font-weight="600"><tspan fill="#00ADD8">●</tspan> Go</tspan><tspan class="detail" x="593.18" y="266.858" font-size="7.92">2.1% (9 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="629.22" y="212.527" width="70.78" height="89.249" /><title>Swift — 2.1% — 1 repository</title>
-    <text class="label" x="664.61" text-anchor="middle"><tspan x="664.61" y="255.612" font-size="11" font-weight="600"><tspan fill="#F05138">●</tspan> Swift</tspan><tspan class="detail" x="664.61" y="266.286" font-size="7.92">2.1% (1 repo)</tspan></text>
+    <g><rect class="cell" x="629.383" y="213.199" width="70.617" height="89.05" /><title>Swift — 2.0% — 1 repository</title>
+    <text class="label" x="664.691" text-anchor="middle"><tspan x="664.691" y="256.184" font-size="11" font-weight="600"><tspan fill="#F05138">●</tspan> Swift</tspan><tspan class="detail" x="664.691" y="266.858" font-size="7.92">2.0% (1 repo)</tspan></text>
     </g>
-    <g><rect class="cell" x="556.645" y="301.776" width="70.389" height="75.069" /><title>PHP — 1.7% — 17 repositories</title>
-    <text class="label" x="591.839" text-anchor="middle"><tspan x="591.839" y="337.911" font-size="10" font-weight="600"><tspan fill="#4F5D95">●</tspan> PHP</tspan><tspan class="detail" x="591.839" y="347.615" font-size="7.2">1.7% (17 repos)</tspan></text>
+    <g><rect class="cell" x="556.978" y="302.249" width="69.684" height="75.483" /><title>PHP — 1.7% — 17 repositories</title>
+    <text class="label" x="591.82" text-anchor="middle"><tspan x="591.82" y="338.59" font-size="10" font-weight="600"><tspan fill="#4F5D95">●</tspan> PHP</tspan><tspan class="detail" x="591.82" y="348.294" font-size="7.2">1.7% (17 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="556.645" y="376.846" width="70.389" height="63.154" /><title>Ruby — 1.4% — 5 repositories</title>
-    <text class="label" x="591.839" text-anchor="middle"><tspan x="591.839" y="406.883" font-size="11" font-weight="600"><tspan fill="#701516">●</tspan> Ruby</tspan><tspan class="detail" x="591.839" y="417.557" font-size="7.92">1.4% (5 repos)</tspan></text>
+    <g><rect class="cell" x="556.978" y="377.732" width="69.684" height="62.268" /><title>Ruby — 1.4% — 5 repositories</title>
+    <text class="label" x="591.82" text-anchor="middle"><tspan x="591.82" y="407.396" font-size="10.5" font-weight="600"><tspan fill="#701516">●</tspan> Ruby</tspan><tspan class="detail" x="591.82" y="417.585" font-size="7.56">1.4% (5 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="627.033" y="301.776" width="72.967" height="36.28" /><title>CSS — 0.9% — 17 repositories</title>
-    <text class="label" x="663.517" text-anchor="middle"><tspan x="663.517" y="318.446" font-size="10.5" font-weight="600"><tspan fill="#663399">●</tspan> CSS</tspan><tspan class="detail" x="663.517" y="328.636" font-size="7.56">0.9% (17 repos)</tspan></text>
+    <g><rect class="cell" x="626.662" y="302.249" width="73.338" height="36.466" /><title>CSS — 0.9% — 18 repositories</title>
+    <text class="label" x="663.331" text-anchor="middle"><tspan x="663.331" y="319.012" font-size="10.5" font-weight="600"><tspan fill="#663399">●</tspan> CSS</tspan><tspan class="detail" x="663.331" y="329.201" font-size="7.56">0.9% (18 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="627.033" y="338.056" width="38.231" height="37.534" /><title>Shell — 0.5% — 9 repositories</title>
-    <text class="label" x="646.149" text-anchor="middle"><tspan x="646.149" y="356.123" font-size="5" font-weight="600"><tspan fill="#89e051">●</tspan> Shell</tspan><tspan class="detail" x="646.149" y="360.975" font-size="3.6">0.5% (9 repos)</tspan></text>
+    <g><rect class="cell" x="626.662" y="338.715" width="38.723" height="37.487" /><title>Shell — 0.5% — 9 repositories</title>
+    <text class="label" x="646.024" text-anchor="middle"><tspan x="646.024" y="356.758" font-size="5" font-weight="600"><tspan fill="#89e051">●</tspan> Shell</tspan><tspan class="detail" x="646.024" y="361.61" font-size="3.6">0.5% (9 repos)</tspan></text>
     </g>
-    <g><rect class="cell" x="665.264" y="338.056" width="34.736" height="37.534" /><title>Typst — 0.4% — 4 repositories</title>
+    <g><rect class="cell" x="665.385" y="338.715" width="34.615" height="37.487" /><title>Typst — 0.4% — 4 repositories</title>
     </g>
-    <g><rect class="cell" x="627.033" y="375.59" width="24.961" height="38.744" /><title>Makefile — 0.3% — 36 repositories</title>
+    <g><rect class="cell" x="626.662" y="376.202" width="25.099" height="38.384" /><title>Makefile — 0.3% — 37 repositories</title>
     </g>
-    <g><rect class="cell" x="627.033" y="414.335" width="24.961" height="25.665" /><title>Lua — 0.2% — 2 repositories</title>
+    <g><rect class="cell" x="626.662" y="414.586" width="25.099" height="25.414" /><title>Lua — 0.2% — 2 repositories</title>
     </g>
-    <g><rect class="cell" x="651.995" y="375.59" width="24.858" height="22.141" /><title>TeX — 0.2% — 4 repositories</title>
+    <g><rect class="cell" x="651.761" y="376.202" width="24.983" height="21.932" /><title>TeX — 0.2% — 4 repositories</title>
     </g>
-    <g><rect class="cell" x="676.853" y="375.59" width="23.147" height="22.141" /><title>C# — 0.2% — 1 repository</title>
+    <g><rect class="cell" x="676.744" y="376.202" width="23.256" height="21.932" /><title>C# — 0.2% — 1 repository</title>
     </g>
-    <g><rect class="cell" x="651.995" y="397.732" width="20.694" height="24.274" /><title>Others — 0.2%</title>
+    <g><rect class="cell" x="651.761" y="398.134" width="20.798" height="24.036" /><title>Others — 0.2%</title>
     </g>
-    <g><rect class="cell" x="651.995" y="422.006" width="20.694" height="17.994" /><title>HCL — 0.1% — 1 repository</title>
+    <g><rect class="cell" x="651.761" y="422.17" width="20.798" height="17.83" /><title>HCL — 0.1% — 1 repository</title>
     </g>
-    <g><rect class="cell" x="672.689" y="397.732" width="13.712" height="16.33" /><title>SCSS — &lt;0.1% — 1 repository</title>
+    <g><rect class="cell" x="672.559" y="398.134" width="13.787" height="16.174" /><title>SCSS — &lt;0.1% — 1 repository</title>
     </g>
-    <g><rect class="cell" x="686.401" y="397.732" width="13.599" height="16.33" /><title>Jupyter Notebook — &lt;0.1% — 1 repository</title>
+    <g><rect class="cell" x="686.346" y="398.134" width="13.654" height="16.174" /><title>Jupyter Notebook — &lt;0.1% — 1 repository</title>
     </g>
-    <g><rect class="cell" x="672.689" y="414.062" width="14.273" height="14.782" /><title>Dockerfile — &lt;0.1% — 14 repositories</title>
+    <g><rect class="cell" x="672.559" y="414.308" width="14.338" height="14.65" /><title>Dockerfile — &lt;0.1% — 14 repositories</title>
     </g>
-    <g><rect class="cell" x="672.689" y="428.843" width="14.273" height="11.157" /><title>PowerShell — &lt;0.1% — 2 repositories</title>
+    <g><rect class="cell" x="672.559" y="428.958" width="14.338" height="11.042" /><title>PowerShell — &lt;0.1% — 2 repositories</title>
     </g>
-    <g><rect class="cell" x="686.962" y="414.062" width="13.038" height="11.882" /><title>C++ — &lt;0.1% — 1 repository</title>
+    <g><rect class="cell" x="686.897" y="414.308" width="13.103" height="11.776" /><title>C++ — &lt;0.1% — 1 repository</title>
     </g>
-    <g><rect class="cell" x="686.962" y="425.944" width="13.038" height="8.528" /><title>D2 — &lt;0.1% — 1 repository</title>
+    <g><rect class="cell" x="686.897" y="426.084" width="13.103" height="8.439" /><title>D2 — &lt;0.1% — 1 repository</title>
     </g>
-    <g><rect class="cell" x="686.962" y="434.472" width="13.038" height="5.528" /><title>Haskell — &lt;0.1% — 2 repositories</title>
+    <g><rect class="cell" x="686.897" y="434.523" width="13.103" height="5.477" /><title>Haskell — &lt;0.1% — 2 repositories</title>
     </g>
   <rect class="frame" x="0.5" y="0.5" width="699" height="439" />
 </svg>
