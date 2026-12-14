@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="796" viewBox="0 0 846 796" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="812" viewBox="0 0 846 812" role="img" aria-labelledby="title description">
   <title id="title">Language activity over time</title>
   <desc id="description">Rows are languages and columns are months. Darker cells represent more days with authored commits that added or modified files identified as that language.</desc>
   <style>
@@ -89,7 +89,7 @@
     <rect x="790.838" y="99.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.51"><title>2026-09 — JavaScript — 3 active days</title></rect>
     <rect x="800.754" y="99.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-10 — JavaScript — 2 active days</title></rect>
     <rect x="810.669" y="99.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.7"><title>2026-11 — JavaScript — 9 active days</title></rect>
-    <rect x="820.585" y="99.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — JavaScript — 1 active day</title></rect>
+    <rect x="820.585" y="99.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-12 — JavaScript — 2 active days</title></rect>
     <rect x="126" y="114" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
     <text class="language" x="118" y="125.52" text-anchor="end">TypeScript</text>
     <rect x="334.725" y="115.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.585"><title>2022-11 — TypeScript — 5 active days</title></rect>
@@ -135,6 +135,7 @@
     <rect x="790.838" y="131.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-09 — HTML — 1 active day</title></rect>
     <rect x="800.754" y="131.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-10 — HTML — 2 active days</title></rect>
     <rect x="810.669" y="131.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.647"><title>2026-11 — HTML — 7 active days</title></rect>
+    <rect x="820.585" y="131.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — HTML — 1 active day</title></rect>
     <rect x="126" y="146" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
     <text class="language" x="118" y="157.52" text-anchor="end">Go</text>
     <rect x="334.725" y="147.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.585"><title>2022-11 — Go — 5 active days</title></rect>
@@ -171,7 +172,7 @@
     <rect x="790.838" y="179.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.985"><title>2026-09 — Python — 24 active days</title></rect>
     <rect x="800.754" y="179.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="1"><title>2026-10 — Python — 25 active days</title></rect>
     <rect x="810.669" y="179.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.937"><title>2026-11 — Python — 21 active days</title></rect>
-    <rect x="820.585" y="179.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — Python — 1 active day</title></rect>
+    <rect x="820.585" y="179.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-12 — Python — 2 active days</title></rect>
     <text class="language" x="118" y="205.52" text-anchor="end">Dockerfile</text>
     <rect x="483.458" y="195.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2024-02 — Dockerfile — 1 active day</title></rect>
     <rect x="562.782" y="195.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2024-10 — Dockerfile — 1 active day</title></rect>
@@ -218,7 +219,7 @@
     <rect x="790.838" y="211.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.791"><title>2026-09 — Shell — 13 active days</title></rect>
     <rect x="800.754" y="211.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.77"><title>2026-10 — Shell — 12 active days</title></rect>
     <rect x="810.669" y="211.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.647"><title>2026-11 — Shell — 7 active days</title></rect>
-    <rect x="820.585" y="211.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — Shell — 1 active day</title></rect>
+    <rect x="820.585" y="211.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-12 — Shell — 2 active days</title></rect>
     <text class="language" x="118" y="237.52" text-anchor="end">Java</text>
     <rect x="503.289" y="227.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2024-04 — Java — 1 active day</title></rect>
     <rect x="562.782" y="227.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2024-10 — Java — 1 active day</title></rect>
@@ -299,6 +300,7 @@
     <rect x="751.176" y="387.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.585"><title>2026-05 — Vue — 5 active days</title></rect>
     <rect x="761.092" y="387.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.585"><title>2026-06 — Vue — 5 active days</title></rect>
     <rect x="810.669" y="387.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.647"><title>2026-11 — Vue — 7 active days</title></rect>
+    <rect x="820.585" y="387.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — Vue — 1 active day</title></rect>
     <rect x="126" y="402" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
     <text class="language" x="118" y="413.52" text-anchor="end">TeX</text>
     <rect x="711.514" y="403.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-01 — TeX — 2 active days</title></rect>
@@ -314,16 +316,18 @@
     <rect x="790.838" y="419.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.7"><title>2026-09 — Rust — 9 active days</title></rect>
     <rect x="800.754" y="419.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.831"><title>2026-10 — Rust — 15 active days</title></rect>
     <rect x="810.669" y="419.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.77"><title>2026-11 — Rust — 12 active days</title></rect>
+    <rect x="820.585" y="419.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — Rust — 1 active day</title></rect>
     <rect x="126" y="434" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
     <text class="language" x="118" y="445.52" text-anchor="end">D2</text>
     <rect x="731.345" y="435.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.51"><title>2026-03 — D2 — 3 active days</title></rect>
-    <text class="language" x="118" y="461.52" text-anchor="end">C++</text>
-    <rect x="741.261" y="451.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-04 — C++ — 2 active days</title></rect>
+    <text class="language" x="118" y="461.52" text-anchor="end">C</text>
+    <rect x="741.261" y="451.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-04 — C — 1 active day</title></rect>
+    <rect x="820.585" y="451.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — C — 1 active day</title></rect>
     <rect x="126" y="466" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
-    <text class="language" x="118" y="477.52" text-anchor="end">M4</text>
-    <rect x="741.261" y="467.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-04 — M4 — 2 active days</title></rect>
-    <text class="language" x="118" y="493.52" text-anchor="end">C</text>
-    <rect x="741.261" y="483.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-04 — C — 1 active day</title></rect>
+    <text class="language" x="118" y="477.52" text-anchor="end">C++</text>
+    <rect x="741.261" y="467.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-04 — C++ — 2 active days</title></rect>
+    <text class="language" x="118" y="493.52" text-anchor="end">M4</text>
+    <rect x="741.261" y="483.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-04 — M4 — 2 active days</title></rect>
     <rect x="126" y="498" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
     <text class="language" x="118" y="509.52" text-anchor="end">Go Template</text>
     <rect x="741.261" y="499.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-04 — Go Template — 1 active day</title></rect>
@@ -365,6 +369,7 @@
     <text class="language" x="118" y="669.52" text-anchor="end">Swift</text>
     <rect x="780.923" y="659.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.51"><title>2026-08 — Swift — 3 active days</title></rect>
     <rect x="810.669" y="659.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-11 — Swift — 1 active day</title></rect>
+    <rect x="820.585" y="659.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.462"><title>2026-12 — Swift — 2 active days</title></rect>
     <text class="language" x="118" y="685.52" text-anchor="end">Scala</text>
     <rect x="790.838" y="675.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.969"><title>2026-09 — Scala — 23 active days</title></rect>
     <rect x="800.754" y="675.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.985"><title>2026-10 — Scala — 24 active days</title></rect>
@@ -382,17 +387,20 @@
     <rect x="800.754" y="723.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-10 — Perl — 1 active day</title></rect>
     <text class="language" x="118" y="749.52" text-anchor="end">C#</text>
     <rect x="810.669" y="739.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-11 — C# — 1 active day</title></rect>
-    <line x1="126" y1="50" x2="126" y2="754" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
-    <text class="tick" x="126" y="781" text-anchor="middle">2021</text>
-    <line x1="235.07" y1="50" x2="235.07" y2="754" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
-    <text class="tick" x="235.07" y="781" text-anchor="middle">2022</text>
-    <line x1="354.056" y1="50" x2="354.056" y2="754" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
-    <text class="tick" x="354.056" y="781" text-anchor="middle">2023</text>
-    <line x1="473.042" y1="50" x2="473.042" y2="754" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
-    <text class="tick" x="473.042" y="781" text-anchor="middle">2024</text>
-    <line x1="592.028" y1="50" x2="592.028" y2="754" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
-    <text class="tick" x="592.028" y="781" text-anchor="middle">2025</text>
-    <line x1="711.014" y1="50" x2="711.014" y2="754" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
-    <text class="tick" x="711.014" y="781" text-anchor="middle">2026</text>
+    <rect x="126" y="754" width="704" height="16" fill="#8b949e" fill-opacity="0.07" />
+    <text class="language" x="118" y="765.52" text-anchor="end">Objective-C</text>
+    <rect x="820.585" y="755.5" width="8.915" height="13" rx="1" fill="#4979f5" fill-opacity="0.4"><title>2026-12 — Objective-C — 1 active day</title></rect>
+    <line x1="126" y1="50" x2="126" y2="770" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
+    <text class="tick" x="126" y="797" text-anchor="middle">2021</text>
+    <line x1="235.07" y1="50" x2="235.07" y2="770" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
+    <text class="tick" x="235.07" y="797" text-anchor="middle">2022</text>
+    <line x1="354.056" y1="50" x2="354.056" y2="770" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
+    <text class="tick" x="354.056" y="797" text-anchor="middle">2023</text>
+    <line x1="473.042" y1="50" x2="473.042" y2="770" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
+    <text class="tick" x="473.042" y="797" text-anchor="middle">2024</text>
+    <line x1="592.028" y1="50" x2="592.028" y2="770" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
+    <text class="tick" x="592.028" y="797" text-anchor="middle">2025</text>
+    <line x1="711.014" y1="50" x2="711.014" y2="770" stroke="#8b949e" stroke-width="0.75" stroke-opacity="0.4" vector-effect="non-scaling-stroke" />
+    <text class="tick" x="711.014" y="797" text-anchor="middle">2026</text>
   </g>
 </svg>
